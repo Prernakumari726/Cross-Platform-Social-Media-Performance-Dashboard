@@ -90,14 +90,6 @@ Each page includes:
 
 ---
 
-## Resume Highlights
-- Analysed 20K+ social media posts, uncovering engagement patterns across sponsorships, content categories, and audience segments
-- Designed a star-schema model and custom DAX measures, enabling structured tracking of cross-platform performance metrics
-- Performed descriptive analytics on engagement metrics, identifying high-impact audiences and content driving higher interaction rates
-- Segmented performance by demographics, revealing insights to improve targeted marketing campaign effectiveness
-
----
-
 ## Data Source
 Publicly available social media dataset sourced from Kaggle.
 
